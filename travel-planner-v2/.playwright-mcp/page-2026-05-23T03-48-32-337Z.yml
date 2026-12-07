@@ -1,0 +1,59 @@
+- generic [ref=e100]:
+  - generic [ref=e101]:
+    - generic:
+      - img
+    - generic [ref=e102]:
+      - generic [ref=e103]:
+        - generic [ref=e104]: ✈
+        - generic [ref=e105]: TravelAI
+      - paragraph [ref=e106]: Your AI-powered travel companion
+    - generic [ref=e107]:
+      - heading "Plan your perfect trip with AI" [level=2] [ref=e108]:
+        - text: Plan your perfect
+        - text: trip with AI
+      - generic [ref=e109]:
+        - generic [ref=e110]:
+          - generic [ref=e111]: ✈
+          - generic [ref=e112]:
+            - paragraph [ref=e113]: Real flight & hotel search
+            - paragraph [ref=e114]: Live prices from global APIs
+        - generic [ref=e115]:
+          - generic [ref=e116]: 🗺
+          - generic [ref=e117]:
+            - paragraph [ref=e118]: AI itinerary planning
+            - paragraph [ref=e119]: Day-by-day trip schedules
+        - generic [ref=e120]:
+          - generic [ref=e121]: 💰
+          - generic [ref=e122]:
+            - paragraph [ref=e123]: Smart budget tools
+            - paragraph [ref=e124]: Track costs across your trip
+    - paragraph [ref=e125]: Travel Planner AI v2
+  - generic [ref=e127]:
+    - generic [ref=e128]:
+      - heading "Welcome back" [level=1] [ref=e129]
+      - paragraph [ref=e130]: Sign in to access chat, explore, and trips.
+    - generic [ref=e131]:
+      - generic [ref=e132]:
+        - generic [ref=e133]:
+          - generic [ref=e134]: Email
+          - generic [ref=e135]:
+            - img [ref=e137]
+            - textbox "you@example.com" [ref=e139]
+        - generic [ref=e140]:
+          - generic [ref=e141]: Password
+          - generic [ref=e142]:
+            - img [ref=e144]
+            - textbox "Your password" [ref=e146]
+            - button [ref=e147] [cursor=pointer]:
+              - img [ref=e148]
+        - generic [ref=e150]:
+          - generic [ref=e151] [cursor=pointer]:
+            - checkbox "Remember me" [ref=e152]
+            - text: Remember me
+          - link "Forgot password?" [ref=e153] [cursor=pointer]:
+            - /url: /forgot-password
+        - button "Sign in" [ref=e154] [cursor=pointer]
+      - paragraph [ref=e155]:
+        - text: Don't have an account?
+        - link "Create account" [ref=e156] [cursor=pointer]:
+          - /url: /register

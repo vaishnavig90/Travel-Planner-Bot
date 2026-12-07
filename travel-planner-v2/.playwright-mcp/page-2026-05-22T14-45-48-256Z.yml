@@ -1,0 +1,73 @@
+- generic [ref=e39]:
+  - navigation [ref=e40]:
+    - generic [ref=e41]:
+      - generic [ref=e42]:
+        - generic [ref=e43]: ✈️
+        - generic [ref=e44]: TravelAI
+      - generic [ref=e45]:
+        - link "💬 Chat" [ref=e46] [cursor=pointer]:
+          - /url: /chat
+        - link "🔍 Explore" [ref=e47] [cursor=pointer]:
+          - /url: /explore
+        - link "🗺️ Trips" [ref=e48] [cursor=pointer]:
+          - /url: /trips
+      - generic [ref=e49]:
+        - combobox "Language" [ref=e50]:
+          - option "EN" [selected]
+          - option "FR"
+          - option "HI"
+          - option "MR"
+          - option "KN"
+        - generic [ref=e51]: Test User
+        - button "Logout" [ref=e52] [cursor=pointer]
+  - main [ref=e53]:
+    - generic [ref=e55]:
+      - complementary [ref=e56]:
+        - button "+ New Conversation" [ref=e58] [cursor=pointer]
+        - button "Plan a trip to Bali for 7 days I'm not sure about that one! I can help with flights, hotels, itineraries, budgets, and packing. Tell me your destination!" [ref=e123] [cursor=pointer]:
+          - generic [ref=e63]: Plan a trip to Bali for 7 days
+          - generic [ref=e64]: I'm not sure about that one! I can help with flights, hotels, itineraries, budgets, and packing. Tell me your destination!
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - generic [ref=e67]:
+            - button "Toggle conversations" [ref=e68] [cursor=pointer]: ☰
+            - generic [ref=e69]: ✈️
+            - generic [ref=e70]:
+              - generic [ref=e71]: Travel Assistant
+              - generic [ref=e72]: AI-powered trip planning
+          - generic [ref=e73]:
+            - generic [ref=e75]:
+              - button "💰 Budget" [ref=e76] [cursor=pointer]
+              - button "✈️ Comfort" [ref=e77] [cursor=pointer]
+              - button "👑 Luxury" [ref=e78] [cursor=pointer]
+              - button "🎒 Solo" [ref=e79] [cursor=pointer]
+              - button "👨‍👩‍👧 Family" [ref=e80] [cursor=pointer]
+            - button "Explore →" [ref=e81] [cursor=pointer]
+        - generic [ref=e84]:
+          - generic [ref=e124]:
+            - generic [ref=e125]: 👤
+            - generic [ref=e127]:
+              - generic [ref=e128]: Plan a trip to Bali for 7 days
+              - generic [ref=e129]: 08:15 PM
+          - generic [ref=e130]:
+            - generic [ref=e131]: AI
+            - generic [ref=e133]:
+              - generic [ref=e134]: I'm not sure about that one! I can help with flights, hotels, itineraries, budgets, and packing. Tell me your destination!
+              - generic [ref=e135]:
+                - text: 08:15 PM
+                - generic [ref=e136]: fallback
+        - generic [ref=e108]:
+          - generic [ref=e109]:
+            - button "✈️ Plan a trip to Bali for 7 days" [ref=e110] [cursor=pointer]
+            - button "🗺️ 7-day Tokyo itinerary" [ref=e111] [cursor=pointer]
+            - button "💰 Budget for Paris 1 week" [ref=e112] [cursor=pointer]
+            - button "🎒 Packing list for Iceland" [ref=e113] [cursor=pointer]
+            - button "🏨 Hotels in Dubai" [ref=e114] [cursor=pointer]
+            - button "✈️ Flights from Delhi to London" [ref=e115] [cursor=pointer]
+            - button "🌴 Suggest a beach destination" [ref=e116] [cursor=pointer]
+            - button "🌤️ Weather in Bali in July" [ref=e117] [cursor=pointer]
+          - generic [ref=e118]:
+            - button "📷" [ref=e119] [cursor=pointer]
+            - textbox "Ask about destinations or upload a photo to identify a place..." [active] [ref=e120]
+            - button "➤" [disabled] [ref=e121] [cursor=pointer]
+  - contentinfo [ref=e122]: Travel Planner AI v2 · Real Flights & Hotels · Custom ML NLP · Map Routes

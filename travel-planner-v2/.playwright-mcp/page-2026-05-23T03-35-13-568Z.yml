@@ -1,0 +1,171 @@
+- generic [ref=e5]:
+  - navigation [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]: ✈️
+        - generic [ref=e10]: TravelAI
+      - generic [ref=e11]:
+        - link "💬 Chat" [ref=e12] [cursor=pointer]:
+          - /url: /chat
+        - link "🔍 Explore" [ref=e13] [cursor=pointer]:
+          - /url: /explore
+        - link "🗺️ Trips" [ref=e14] [cursor=pointer]:
+          - /url: /trips
+      - generic [ref=e15]:
+        - combobox "Language" [ref=e16]:
+          - option "EN" [selected]
+          - option "FR"
+          - option "HI"
+          - option "MR"
+          - option "KN"
+        - generic [ref=e17]: Test User
+        - button "Logout" [ref=e18] [cursor=pointer]
+  - main [ref=e19]:
+    - generic [ref=e20]:
+      - heading "🔍 Explore Flights & Hotels" [level=1] [ref=e21]
+      - paragraph [ref=e22]: Real data from live APIs · Map routing for nearby destinations
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - text: From
+            - textbox "Origin city" [ref=e26]: Delhi
+          - generic [ref=e27]:
+            - text: To
+            - textbox "Destination city" [ref=e28]: Goa
+          - generic [ref=e29]:
+            - text: Date
+            - textbox [ref=e30]: 2026-06-22
+          - generic [ref=e31]:
+            - text: Budget
+            - combobox [ref=e32]:
+              - option "Budget"
+              - option "Mid-Range" [selected]
+              - option "Luxury"
+          - button "🔍 Search" [ref=e34] [cursor=pointer]
+        - generic [ref=e36]:
+          - generic [ref=e37]: "Mode:"
+          - button "💰 Budget" [ref=e38] [cursor=pointer]
+          - button "✈️ Comfort" [ref=e39] [cursor=pointer]
+          - button "👑 Luxury" [ref=e40] [cursor=pointer]
+          - button "🎒 Solo" [ref=e41] [cursor=pointer]
+          - button "👨‍👩‍👧 Family" [ref=e42] [cursor=pointer]
+        - generic [ref=e43]:
+          - generic [ref=e44]: "Quick:"
+          - button "Delhi → Goa" [ref=e45] [cursor=pointer]
+          - button "Delhi → Mumbai" [ref=e46] [cursor=pointer]
+          - button "Bangalore → Chennai" [ref=e47] [cursor=pointer]
+          - button "London → Paris" [ref=e48] [cursor=pointer]
+          - button "New York → Miami" [ref=e49] [cursor=pointer]
+        - generic [ref=e50]:
+          - generic [ref=e51]: "Recent:"
+          - button "Delhi → Goa" [ref=e52] [cursor=pointer]
+      - generic [ref=e53]:
+        - 'heading "🗺️ Route Map: Delhi → Goa" [level=2] [ref=e55]'
+        - generic [ref=e56]:
+          - generic [ref=e57]:
+            - generic:
+              - generic:
+                - img
+              - generic:
+                - button "Delhi" [ref=e59] [cursor=pointer]:
+                  - generic [ref=e256]: Delhi
+                - button "Goa" [ref=e61] [cursor=pointer]:
+                  - generic [ref=e257]: Goa
+                - button "🏨" [ref=e63] [cursor=pointer]:
+                  - generic [ref=e258]: 🏨
+                - button "🏨" [ref=e65] [cursor=pointer]:
+                  - generic [ref=e259]: 🏨
+                - button "🏨" [ref=e67] [cursor=pointer]:
+                  - generic [ref=e260]: 🏨
+            - generic:
+              - generic [ref=e69]:
+                - button "Zoom in" [ref=e70] [cursor=pointer]: +
+                - button "Zoom out" [ref=e71] [cursor=pointer]: −
+              - generic [ref=e72]:
+                - link "Leaflet" [ref=e73] [cursor=pointer]:
+                  - /url: https://leafletjs.com
+                  - img [ref=e74]
+                  - text: Leaflet
+                - text: "| ©"
+                - link "OpenStreetMap" [ref=e78] [cursor=pointer]:
+                  - /url: https://www.openstreetmap.org/copyright
+          - generic [ref=e79]:
+            - generic [ref=e80]: Flight path
+            - generic [ref=e82]: "✈ Air distance: 1522 km"
+        - generic [ref=e83]: ℹ️ Delhi → Goa is ~1522 km — best reached by ✈️ flight (drive route not shown for international/long routes)
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - button "✈️ Flights (6)" [ref=e86] [cursor=pointer]
+          - button "🏨 Hotels (3)" [active] [ref=e87] [cursor=pointer]
+          - button "🗺️ Map" [ref=e88] [cursor=pointer]
+        - generic [ref=e261]:
+          - generic [ref=e262]:
+            - strong [ref=e263]: ℹ️ Showing curated hotel data.
+            - text: Prices are representative — click Booking.com for live rates.
+          - generic [ref=e264]:
+            - generic [ref=e265]: "Sort by:"
+            - button "Price" [ref=e266] [cursor=pointer]
+            - button "Rating" [ref=e267] [cursor=pointer]
+            - button "Stars" [ref=e268] [cursor=pointer]
+          - generic [ref=e269]:
+            - generic [ref=e270] [cursor=pointer]:
+              - generic [ref=e271]:
+                - generic [ref=e272]:
+                  - generic [ref=e273]: Cidade de Goa
+                  - generic [ref=e274]: Panaji
+                - generic [ref=e275]:
+                  - generic [ref=e276]: $100
+                  - generic [ref=e277]: /night
+              - generic [ref=e278]:
+                - generic "4 out of 5 stars" [ref=e279]: ★★★★☆
+                - generic [ref=e280]: 8.3/10
+              - generic [ref=e281]:
+                - link "Booking.com ↗" [ref=e282]:
+                  - /url: https://www.booking.com/search.html?ss=Cidade%20de%20Goa%20Goa&checkin=2026-05-23
+                - link "Agoda ↗" [ref=e283]:
+                  - /url: https://www.agoda.com/search?city=Goa&checkIn=2026-05-23
+              - generic [ref=e285]:
+                - generic [ref=e286]: 🚗 Get a ride
+                - button "Show options" [ref=e287]
+            - generic [ref=e288] [cursor=pointer]:
+              - generic [ref=e289]:
+                - generic [ref=e290]:
+                  - generic [ref=e291]: The Park Calangute
+                  - generic [ref=e292]: Calangute
+                - generic [ref=e293]:
+                  - generic [ref=e294]: $120
+                  - generic [ref=e295]: /night
+              - generic [ref=e296]:
+                - generic "4 out of 5 stars" [ref=e297]: ★★★★☆
+                - generic [ref=e298]: 8.5/10
+              - generic [ref=e299]:
+                - link "Booking.com ↗" [ref=e300]:
+                  - /url: https://www.booking.com/search.html?ss=The%20Park%20Calangute%20Goa&checkin=2026-05-23
+                - link "Agoda ↗" [ref=e301]:
+                  - /url: https://www.agoda.com/search?city=Goa&checkIn=2026-05-23
+              - generic [ref=e303]:
+                - generic [ref=e304]: 🚗 Get a ride
+                - button "Show options" [ref=e305]
+            - generic [ref=e306] [cursor=pointer]:
+              - generic [ref=e307]:
+                - generic [ref=e308]:
+                  - generic [ref=e309]: Alila Diwa Goa
+                  - generic [ref=e310]: Majorda
+                - generic [ref=e311]:
+                  - generic [ref=e312]: $280
+                  - generic [ref=e313]: /night
+              - generic [ref=e314]:
+                - generic "5 out of 5 stars" [ref=e315]: ★★★★★
+                - generic [ref=e316]: 9/10
+              - generic [ref=e317]:
+                - link "Booking.com ↗" [ref=e318]:
+                  - /url: https://www.booking.com/search.html?ss=Alila%20Diwa%20Goa%20Goa&checkin=2026-05-23
+                - link "Agoda ↗" [ref=e319]:
+                  - /url: https://www.agoda.com/search?city=Goa&checkIn=2026-05-23
+              - generic [ref=e321]:
+                - generic [ref=e322]: 🚗 Get a ride
+                - button "Show options" [ref=e323]
+        - generic [ref=e252]:
+          - generic [ref=e253]: "💾 Save to:"
+          - generic [ref=e254]: No trips — create one first.
+  - contentinfo [ref=e255]: Travel Planner AI v2 · Real Flights & Hotels · Custom ML NLP · Map Routes

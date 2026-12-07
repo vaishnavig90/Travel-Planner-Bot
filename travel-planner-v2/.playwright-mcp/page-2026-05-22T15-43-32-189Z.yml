@@ -1,0 +1,77 @@
+- generic [ref=e5]:
+  - navigation [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]: ✈️
+        - generic [ref=e10]: TravelAI
+      - generic [ref=e11]:
+        - link "💬 Chat" [ref=e12] [cursor=pointer]:
+          - /url: /chat
+        - link "🔍 Explore" [ref=e13] [cursor=pointer]:
+          - /url: /explore
+        - link "🗺️ Trips" [ref=e14] [cursor=pointer]:
+          - /url: /trips
+      - generic [ref=e15]:
+        - combobox "Language" [ref=e16]:
+          - option "EN" [selected]
+          - option "FR"
+          - option "HI"
+          - option "MR"
+          - option "KN"
+        - generic [ref=e17]: Test User
+        - button "Logout" [ref=e18] [cursor=pointer]
+  - main [ref=e19]:
+    - generic [ref=e21]:
+      - complementary [ref=e22]:
+        - button "+ New Conversation" [ref=e24] [cursor=pointer]
+        - generic [ref=e25]:
+          - 'button "Plan a 5 day trip to Paris with budget Paris, the City of Love. I''d be delighted to help you plan a 5-day trip. Here''s a concise breakdown: **Day 1-5:** - Explore iconic landmarks like the Eiffel Tower, Louvre, and Notre-Dame - Wander along the Seine River and visit charming neighborhoods like Montmartre **Budget Breakdown:** - Flights: $500 - $800 - Accommodation (hostel): $300 - $500 (avg. $60 - $100 per night) - Food: $200 - $300 (avg. $40 - $60 per day) - Transportation: $20 - $50 (metro passes) - Attractions: $100 - $150 (museums, landmarks) - Total: $1,120 - $1,800 **Tips:** - Book flights and accommodation in advance to save - Buy a Paris Museum Pass for attraction discounts - Enjoy street food and cafes for affordable dining This budget breakdown should help you plan a wonderful 5-day trip to Paris. Bon voyage!" [ref=e146] [cursor=pointer]':
+            - generic [ref=e121]: Plan a 5 day trip to Paris with budget
+            - generic [ref=e122]: "Paris, the City of Love. I'd be delighted to help you plan a 5-day trip. Here's a concise breakdown: **Day 1-5:** - Explore iconic landmarks like the Eiffel Tower, Louvre, and Notre-Dame - Wander along the Seine River and visit charming neighborhoods like Montmartre **Budget Breakdown:** - Flights: $500 - $800 - Accommodation (hostel): $300 - $500 (avg. $60 - $100 per night) - Food: $200 - $300 (avg. $40 - $60 per day) - Transportation: $20 - $50 (metro passes) - Attractions: $100 - $150 (museums, landmarks) - Total: $1,120 - $1,800 **Tips:** - Book flights and accommodation in advance to save - Buy a Paris Museum Pass for attraction discounts - Enjoy street food and cafes for affordable dining This budget breakdown should help you plan a wonderful 5-day trip to Paris. Bon voyage!"
+          - 'button "New Conversation I didn''t quite catch that! Try: • \"Plan a trip to Bali\" • \"Budget for Tokyo 7 days\" • \"Hotels in Dubai\" • \"Packing list for Iceland\"" [ref=e26] [cursor=pointer]':
+            - generic [ref=e29]: New Conversation
+            - generic [ref=e30]: "I didn't quite catch that! Try: • \"Plan a trip to Bali\" • \"Budget for Tokyo 7 days\" • \"Hotels in Dubai\" • \"Packing list for Iceland\""
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - button "Toggle conversations" [ref=e34] [cursor=pointer]: ☰
+            - generic [ref=e35]: ✈️
+            - generic [ref=e36]:
+              - generic [ref=e37]: Travel Assistant
+              - generic [ref=e38]: AI-powered trip planning
+          - generic [ref=e39]:
+            - generic [ref=e41]:
+              - button "💰 Budget" [ref=e42] [cursor=pointer]
+              - button "✈️ Comfort" [ref=e43] [cursor=pointer]
+              - button "👑 Luxury" [ref=e44] [cursor=pointer]
+              - button "🎒 Solo" [ref=e45] [cursor=pointer]
+              - button "👨‍👩‍👧 Family" [ref=e46] [cursor=pointer]
+            - button "Explore →" [ref=e47] [cursor=pointer]
+        - generic [ref=e50]:
+          - generic [ref=e147]:
+            - generic [ref=e148]: 👤
+            - generic [ref=e150]:
+              - generic [ref=e151]: Plan a 5 day trip to Paris with budget breakdown
+              - generic [ref=e152]: 09:13 PM
+          - generic [ref=e153]:
+            - generic [ref=e154]: AI
+            - generic [ref=e156]:
+              - generic [ref=e157]: "Paris, the City of Love. I'd be delighted to help you plan a 5-day trip. Here's a concise breakdown: **Day 1-5:** - Explore iconic landmarks like the Eiffel Tower, Louvre, and Notre-Dame - Wander along the Seine River and visit charming neighborhoods like Montmartre **Budget Breakdown:** - Flights: $500 - $800 - Accommodation (hostel): $300 - $500 (avg. $60 - $100 per night) - Food: $200 - $300 (avg. $40 - $60 per day) - Transportation: $20 - $50 (metro passes) - Attractions: $100 - $150 (museums, landmarks) - Total: $1,120 - $1,800 **Tips:** - Book flights and accommodation in advance to save - Buy a Paris Museum Pass for attraction discounts - Enjoy street food and cafes for affordable dining This budget breakdown should help you plan a wonderful 5-day trip to Paris. Bon voyage!"
+              - generic [ref=e158]:
+                - text: 09:13 PM
+                - generic [ref=e159]: fallback
+        - generic [ref=e103]:
+          - generic [ref=e104]:
+            - button "✈️ Plan a trip to Bali for 7 days" [ref=e105] [cursor=pointer]
+            - button "🗺️ 7-day Tokyo itinerary" [ref=e106] [cursor=pointer]
+            - button "💰 Budget for Paris 1 week" [ref=e107] [cursor=pointer]
+            - button "🎒 Packing list for Iceland" [ref=e108] [cursor=pointer]
+            - button "🏨 Hotels in Dubai" [ref=e109] [cursor=pointer]
+            - button "✈️ Flights from Delhi to London" [ref=e110] [cursor=pointer]
+            - button "🌴 Suggest a beach destination" [ref=e111] [cursor=pointer]
+            - button "🌤️ Weather in Bali in July" [ref=e112] [cursor=pointer]
+          - generic [ref=e113]:
+            - button "📷" [ref=e114] [cursor=pointer]
+            - textbox "Ask about destinations or upload a photo to identify a place..." [active] [ref=e115]
+            - button "➤" [disabled] [ref=e116] [cursor=pointer]
+  - contentinfo [ref=e117]: Travel Planner AI v2 · Real Flights & Hotels · Custom ML NLP · Map Routes

@@ -1,0 +1,97 @@
+- generic [ref=e5]:
+  - navigation [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]: ✈️
+        - generic [ref=e10]: TravelAI
+      - generic [ref=e11]:
+        - link "💬 Chat" [ref=e12] [cursor=pointer]:
+          - /url: /chat
+        - link "🔍 Explore" [ref=e13] [cursor=pointer]:
+          - /url: /explore
+        - link "🗺️ Trips" [ref=e14] [cursor=pointer]:
+          - /url: /trips
+      - generic [ref=e15]:
+        - combobox "Language" [ref=e16]:
+          - option "EN" [selected]
+          - option "FR"
+          - option "HI"
+          - option "MR"
+          - option "KN"
+        - generic [ref=e17]: Test User
+        - button "Logout" [ref=e18] [cursor=pointer]
+  - main [ref=e19]:
+    - generic [ref=e21]:
+      - complementary [ref=e22]:
+        - button "+ New Conversation" [ref=e24] [cursor=pointer]
+        - generic [ref=e25]:
+          - 'button "New Conversation 🛫️ Planning a trip from Delhi to London? 🎉 I''d be happy to help. Here are some flight options: - Direct flights: Air India, British Airways, and Virgin Atlantic operate direct flights (around 9.5 hours). - Layover flights: Emirates, Qatar Airways, and Lufthansa offer flights with layovers (around 12-14 hours). Prices vary depending on the airline, time of year, and how far in advance you book. On average, expect to pay: - Economy: ₹50,000 - ₹80,000 - Premium Economy: ₹80,000 - ₹1,20,000 - Business Class: ₹1,50,000 - ₹2,50,000 When are you planning to travel? I can help you find the best deals and options. 📅️" [ref=e26] [cursor=pointer]':
+            - generic [ref=e29]: New Conversation
+            - generic [ref=e30]: "🛫️ Planning a trip from Delhi to London? 🎉 I'd be happy to help. Here are some flight options: - Direct flights: Air India, British Airways, and Virgin Atlantic operate direct flights (around 9.5 hours). - Layover flights: Emirates, Qatar Airways, and Lufthansa offer flights with layovers (around 12-14 hours). Prices vary depending on the airline, time of year, and how far in advance you book. On average, expect to pay: - Economy: ₹50,000 - ₹80,000 - Premium Economy: ₹80,000 - ₹1,20,000 - Business Class: ₹1,50,000 - ₹2,50,000 When are you planning to travel? I can help you find the best deals and options. 📅️"
+          - button "New Conversation No messages yet" [ref=e31] [cursor=pointer]:
+            - generic [ref=e34]: New Conversation
+            - generic [ref=e35]: No messages yet
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - generic [ref=e38]:
+            - button "Toggle conversations" [ref=e39] [cursor=pointer]: ☰
+            - generic [ref=e40]: ✈️
+            - generic [ref=e41]:
+              - generic [ref=e42]: Travel Assistant
+              - generic [ref=e43]: AI-powered trip planning
+          - generic [ref=e44]:
+            - generic [ref=e46]:
+              - button "💰 Budget" [ref=e47] [cursor=pointer]
+              - button "✈️ Comfort" [ref=e48] [cursor=pointer]
+              - button "👑 Luxury" [ref=e49] [cursor=pointer]
+              - button "🎒 Solo" [ref=e50] [cursor=pointer]
+              - button "👨‍👩‍👧 Family" [ref=e51] [cursor=pointer]
+            - button "Explore →" [ref=e52] [cursor=pointer]
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - generic [ref=e57]: 👤
+            - generic [ref=e59]:
+              - generic [ref=e60]: Plan a 5 day trip to Paris with budget breakdown
+              - generic [ref=e61]: 09:13 PM
+          - generic [ref=e62]:
+            - generic [ref=e63]: AI
+            - generic [ref=e64]:
+              - generic [ref=e65]:
+                - generic [ref=e66]: "Paris, the City of Love. I'd be delighted to help you plan a 5-day trip. Here's a concise breakdown: **Day 1-5:** - Explore iconic landmarks like the Eiffel Tower, Louvre, and Notre-Dame - Wander along the Seine River and visit charming neighborhoods like Montmartre **Budget Breakdown:** - Flights: $500 - $800 - Accommodation (hostel): $300 - $500 (avg. $60 - $100 per night) - Food: $200 - $300 (avg. $40 - $60 per day) - Transportation: $20 - $50 (metro passes) - Attractions: $100 - $150 (museums, landmarks) - Total: $1,120 - $1,800 **Tips:** - Book flights and accommodation in advance to save - Buy a Paris Museum Pass for attraction discounts - Enjoy street food and cafes for affordable dining This budget breakdown should help you plan a wonderful 5-day trip to Paris. Bon voyage!"
+                - generic [ref=e67]: 09:13 PM
+              - button "🤖 NLP · fallback ▼" [ref=e69] [cursor=pointer]:
+                - generic [ref=e70]:
+                  - generic [ref=e71]: 🤖
+                  - generic [ref=e72]: NLP · fallback
+                - generic [ref=e73]: ▼
+          - generic [ref=e74]:
+            - generic [ref=e75]: 👤
+            - generic [ref=e77]:
+              - generic [ref=e78]: ✈️ Flights from Delhi to London
+              - generic [ref=e79]: 09:13 PM
+          - generic [ref=e80]:
+            - generic [ref=e81]: AI
+            - generic [ref=e82]:
+              - generic [ref=e83]:
+                - generic [ref=e84]: "🛫️ Planning a trip from Delhi to London? 🎉 I'd be happy to help. Here are some flight options: - Direct flights: Air India, British Airways, and Virgin Atlantic operate direct flights (around 9.5 hours). - Layover flights: Emirates, Qatar Airways, and Lufthansa offer flights with layovers (around 12-14 hours). Prices vary depending on the airline, time of year, and how far in advance you book. On average, expect to pay: - Economy: ₹50,000 - ₹80,000 - Premium Economy: ₹80,000 - ₹1,20,000 - Business Class: ₹1,50,000 - ₹2,50,000 When are you planning to travel? I can help you find the best deals and options. 📅️"
+                - generic [ref=e85]: 09:13 PM
+              - button "🤖 NLP · fallback ▼" [ref=e87] [cursor=pointer]:
+                - generic [ref=e88]:
+                  - generic [ref=e89]: 🤖
+                  - generic [ref=e90]: NLP · fallback
+                - generic [ref=e91]: ▼
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - button "✈️ Plan a trip to Bali for 7 days" [ref=e94] [cursor=pointer]
+            - button "🗺️ 7-day Tokyo itinerary" [ref=e95] [cursor=pointer]
+            - button "💰 Budget for Paris 1 week" [ref=e96] [cursor=pointer]
+            - button "🎒 Packing list for Iceland" [ref=e97] [cursor=pointer]
+            - button "🏨 Hotels in Dubai" [ref=e98] [cursor=pointer]
+            - button "✈️ Flights from Delhi to London" [ref=e99] [cursor=pointer]
+            - button "🌴 Suggest a beach destination" [ref=e100] [cursor=pointer]
+            - button "🌤️ Weather in Bali in July" [ref=e101] [cursor=pointer]
+          - generic [ref=e102]:
+            - button "📷" [ref=e103] [cursor=pointer]
+            - textbox "Ask about destinations or upload a photo to identify a place..." [ref=e104]
+            - button "➤" [disabled] [ref=e105] [cursor=pointer]
+  - contentinfo [ref=e106]: Travel Planner AI v2 · Real Flights & Hotels · Custom ML NLP · Map Routes

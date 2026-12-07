@@ -1,0 +1,248 @@
+- generic [ref=e5]:
+  - navigation [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]: ✈️
+        - generic [ref=e10]: TravelAI
+      - generic [ref=e11]:
+        - link "💬 Chat" [ref=e12] [cursor=pointer]:
+          - /url: /chat
+        - link "🔍 Explore" [ref=e13] [cursor=pointer]:
+          - /url: /explore
+        - link "🗺️ Trips" [ref=e14] [cursor=pointer]:
+          - /url: /trips
+      - generic [ref=e15]:
+        - combobox "Language" [ref=e16]:
+          - option "EN" [selected]
+          - option "FR"
+          - option "HI"
+          - option "MR"
+          - option "KN"
+        - generic [ref=e17]: Test User
+        - button "Logout" [ref=e18] [cursor=pointer]
+  - main [ref=e19]:
+    - generic [ref=e100]:
+      - heading "🔍 Explore Flights & Hotels" [level=1] [ref=e101]
+      - paragraph [ref=e102]: Real data from live APIs · Map routing for nearby destinations
+      - generic [ref=e103]:
+        - generic [ref=e104]:
+          - generic [ref=e105]:
+            - text: From
+            - textbox "Origin city" [ref=e106]: Delhi
+          - generic [ref=e107]:
+            - text: To
+            - textbox "Destination city" [ref=e108]: Goa
+          - generic [ref=e109]:
+            - text: Date
+            - textbox [ref=e110]: 2026-06-22
+          - generic [ref=e111]:
+            - text: Budget
+            - combobox [ref=e112]:
+              - option "Budget"
+              - option "Mid-Range" [selected]
+              - option "Luxury"
+          - button "🔍 Search" [ref=e114] [cursor=pointer]
+        - generic [ref=e116]:
+          - generic [ref=e117]: "Mode:"
+          - button "💰 Budget" [ref=e118] [cursor=pointer]
+          - button "✈️ Comfort" [ref=e119] [cursor=pointer]
+          - button "👑 Luxury" [ref=e120] [cursor=pointer]
+          - button "🎒 Solo" [ref=e121] [cursor=pointer]
+          - button "👨‍👩‍👧 Family" [ref=e122] [cursor=pointer]
+        - generic [ref=e123]:
+          - generic [ref=e124]: "Quick:"
+          - button "Delhi → Goa" [ref=e125] [cursor=pointer]
+          - button "Delhi → Mumbai" [ref=e126] [cursor=pointer]
+          - button "Bangalore → Chennai" [ref=e127] [cursor=pointer]
+          - button "London → Paris" [ref=e128] [cursor=pointer]
+          - button "New York → Miami" [ref=e129] [cursor=pointer]
+        - generic [ref=e135]:
+          - generic [ref=e136]: "Recent:"
+          - button "Delhi → Goa" [ref=e137] [cursor=pointer]
+      - generic [ref=e138]:
+        - 'heading "🗺️ Route Map: Delhi → Goa" [level=2] [ref=e140]'
+        - generic [ref=e141]:
+          - generic [ref=e142]:
+            - generic:
+              - generic:
+                - img
+              - generic:
+                - button "Delhi" [ref=e144] [cursor=pointer]:
+                  - generic [ref=e145]: Delhi
+                - button "Goa" [ref=e146] [cursor=pointer]:
+                  - generic [ref=e147]: Goa
+                - button "🏨" [ref=e148] [cursor=pointer]:
+                  - generic [ref=e149]: 🏨
+                - button "🏨" [ref=e150] [cursor=pointer]:
+                  - generic [ref=e151]: 🏨
+                - button "🏨" [ref=e152] [cursor=pointer]:
+                  - generic [ref=e153]: 🏨
+            - generic:
+              - generic [ref=e154]:
+                - button "Zoom in" [ref=e155] [cursor=pointer]: +
+                - button "Zoom out" [ref=e156] [cursor=pointer]: −
+              - generic [ref=e157]:
+                - link "Leaflet" [ref=e158] [cursor=pointer]:
+                  - /url: https://leafletjs.com
+                  - img [ref=e159]
+                  - text: Leaflet
+                - text: "| ©"
+                - link "OpenStreetMap" [ref=e163] [cursor=pointer]:
+                  - /url: https://www.openstreetmap.org/copyright
+          - generic [ref=e164]:
+            - generic [ref=e165]: Flight path
+            - generic [ref=e167]: "✈ Air distance: 1522 km"
+        - generic [ref=e168]: ℹ️ Delhi → Goa is ~1522 km — best reached by ✈️ flight (drive route not shown for international/long routes)
+      - generic [ref=e169]:
+        - generic [ref=e170]:
+          - button "✈️ Flights (6)" [ref=e171] [cursor=pointer]
+          - button "🏨 Hotels (3)" [ref=e172] [cursor=pointer]
+          - button "🗺️ Map" [ref=e173] [cursor=pointer]
+        - generic [ref=e174]:
+          - generic [ref=e175]:
+            - generic [ref=e176]: "Sort by:"
+            - button "Price" [ref=e177] [cursor=pointer]
+            - button "Duration" [ref=e178] [cursor=pointer]
+            - button "Stops" [ref=e179] [cursor=pointer]
+          - generic [ref=e180]:
+            - generic [ref=e181]:
+              - generic [ref=e182]:
+                - generic [ref=e183]: AI
+                - generic [ref=e184]:
+                  - generic [ref=e185]: Air India
+                  - generic [ref=e186]: AI9892
+              - generic [ref=e187]:
+                - generic [ref=e188]: $61
+                - generic [ref=e189]: Economy
+            - generic [ref=e190]:
+              - generic [ref=e191]:
+                - generic [ref=e192]: DEL
+                - generic [ref=e193]: 18:35
+              - generic [ref=e194]:
+                - generic [ref=e195]: 2h 40m
+                - generic [ref=e198]: ✈
+                - generic [ref=e200]: Non-stop
+              - generic [ref=e201]:
+                - generic [ref=e202]: GOI
+                - generic [ref=e203]: 21:15
+            - link "View on Google Flights ↗" [ref=e205] [cursor=pointer]:
+              - /url: https://www.google.com/flights?hl=en#flt=DEL.GOI.2026-06-22
+          - generic [ref=e206]:
+            - generic [ref=e207]:
+              - generic [ref=e208]:
+                - generic [ref=e209]: AI
+                - generic [ref=e210]:
+                  - generic [ref=e211]: Air India
+                  - generic [ref=e212]: AI9894
+              - generic [ref=e213]:
+                - generic [ref=e214]: $61
+                - generic [ref=e215]: Economy
+            - generic [ref=e216]:
+              - generic [ref=e217]:
+                - generic [ref=e218]: DEL
+                - generic [ref=e219]: 21:25
+              - generic [ref=e220]:
+                - generic [ref=e221]: 2h 40m
+                - generic [ref=e224]: ✈
+                - generic [ref=e226]: Non-stop
+              - generic [ref=e227]:
+                - generic [ref=e228]: GOI
+                - generic [ref=e229]: 00:05
+            - link "View on Google Flights ↗" [ref=e231] [cursor=pointer]:
+              - /url: https://www.google.com/flights?hl=en#flt=DEL.GOI.2026-06-22
+          - generic [ref=e232]:
+            - generic [ref=e233]:
+              - generic [ref=e234]:
+                - generic [ref=e235]: AI
+                - generic [ref=e236]:
+                  - generic [ref=e237]: Air India
+                  - generic [ref=e238]: AI9540
+              - generic [ref=e239]:
+                - generic [ref=e240]: $65
+                - generic [ref=e241]: Economy
+            - generic [ref=e242]:
+              - generic [ref=e243]:
+                - generic [ref=e244]: DEL
+                - generic [ref=e245]: 05:00
+              - generic [ref=e246]:
+                - generic [ref=e247]: 2h 30m
+                - generic [ref=e250]: ✈
+                - generic [ref=e252]: Non-stop
+              - generic [ref=e253]:
+                - generic [ref=e254]: GOI
+                - generic [ref=e255]: 07:30
+            - link "View on Google Flights ↗" [ref=e257] [cursor=pointer]:
+              - /url: https://www.google.com/flights?hl=en#flt=DEL.GOI.2026-06-22
+          - generic [ref=e258]:
+            - generic [ref=e259]:
+              - generic [ref=e260]:
+                - generic [ref=e261]: AI
+                - generic [ref=e262]:
+                  - generic [ref=e263]: Air India
+                  - generic [ref=e264]: AI9722
+              - generic [ref=e265]:
+                - generic [ref=e266]: $65
+                - generic [ref=e267]: Economy
+            - generic [ref=e268]:
+              - generic [ref=e269]:
+                - generic [ref=e270]: DEL
+                - generic [ref=e271]: 11:55
+              - generic [ref=e272]:
+                - generic [ref=e273]: 2h 35m
+                - generic [ref=e276]: ✈
+                - generic [ref=e278]: Non-stop
+              - generic [ref=e279]:
+                - generic [ref=e280]: GOI
+                - generic [ref=e281]: 14:30
+            - link "View on Google Flights ↗" [ref=e283] [cursor=pointer]:
+              - /url: https://www.google.com/flights?hl=en#flt=DEL.GOI.2026-06-22
+          - generic [ref=e284]:
+            - generic [ref=e285]:
+              - generic [ref=e286]:
+                - generic [ref=e287]: AI
+                - generic [ref=e288]:
+                  - generic [ref=e289]: Air India
+                  - generic [ref=e290]: AI1734
+              - generic [ref=e291]:
+                - generic [ref=e292]: $66
+                - generic [ref=e293]: Economy
+            - generic [ref=e294]:
+              - generic [ref=e295]:
+                - generic [ref=e296]: DEL
+                - generic [ref=e297]: 18:25
+              - generic [ref=e298]:
+                - generic [ref=e299]: 2h 40m
+                - generic [ref=e302]: ✈
+                - generic [ref=e304]: Non-stop
+              - generic [ref=e305]:
+                - generic [ref=e306]: GOI
+                - generic [ref=e307]: 21:05
+            - link "View on Google Flights ↗" [ref=e309] [cursor=pointer]:
+              - /url: https://www.google.com/flights?hl=en#flt=DEL.GOI.2026-06-22
+          - generic [ref=e310]:
+            - generic [ref=e311]:
+              - generic [ref=e312]:
+                - generic [ref=e313]: AI
+                - generic [ref=e314]:
+                  - generic [ref=e315]: Air India
+                  - generic [ref=e316]: AI487
+              - generic [ref=e317]:
+                - generic [ref=e318]: $76
+                - generic [ref=e319]: Economy
+            - generic [ref=e320]:
+              - generic [ref=e321]:
+                - generic [ref=e322]: DEL
+                - generic [ref=e323]: 16:00
+              - generic [ref=e324]:
+                - generic [ref=e325]: 2h 40m
+                - generic [ref=e328]: ✈
+                - generic [ref=e330]: Non-stop
+              - generic [ref=e331]:
+                - generic [ref=e332]: GOI
+                - generic [ref=e333]: 18:40
+            - link "View on Google Flights ↗" [ref=e335] [cursor=pointer]:
+              - /url: https://www.google.com/flights?hl=en#flt=DEL.GOI.2026-06-22
+        - generic [ref=e337]:
+          - generic [ref=e338]: "💾 Save to:"
+          - generic [ref=e339]: No trips — create one first.
+  - contentinfo [ref=e99]: Travel Planner AI v2 · Real Flights & Hotels · Custom ML NLP · Map Routes

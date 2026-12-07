@@ -1,0 +1,24 @@
+- generic [ref=e21]:
+  - heading "Create your account" [level=1] [ref=e22]
+  - paragraph [ref=e23]: Start planning trips with AI-powered chat and live travel data.
+  - generic [ref=e24]:
+    - generic [ref=e25]:
+      - text: Name
+      - textbox "Your name" [ref=e26]
+    - generic [ref=e27]:
+      - text: Email
+      - textbox "you@example.com" [ref=e28]
+    - generic [ref=e29]:
+      - text: Password
+      - textbox "Create a strong password" [ref=e30]
+    - generic [ref=e31]:
+      - text: Confirm password
+      - textbox [ref=e32]
+    - generic [ref=e33]:
+      - checkbox "Keep me signed in" [checked] [ref=e34]
+      - text: Keep me signed in
+    - button "Create account" [ref=e35] [cursor=pointer]
+  - generic [ref=e36]:
+    - text: Already have an account?
+    - link "Sign in" [ref=e37] [cursor=pointer]:
+      - /url: /login

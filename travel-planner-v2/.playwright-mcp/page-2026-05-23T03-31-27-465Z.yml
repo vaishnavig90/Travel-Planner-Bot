@@ -1,0 +1,64 @@
+- generic [ref=e5]:
+  - navigation [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]: ✈️
+        - generic [ref=e10]: TravelAI
+      - generic [ref=e11]:
+        - link "💬 Chat" [ref=e12] [cursor=pointer]:
+          - /url: /chat
+        - link "🔍 Explore" [ref=e13] [cursor=pointer]:
+          - /url: /explore
+        - link "🗺️ Trips" [ref=e14] [cursor=pointer]:
+          - /url: /trips
+      - generic [ref=e15]:
+        - combobox "Language" [ref=e16]:
+          - option "EN" [selected]
+          - option "FR"
+          - option "HI"
+          - option "MR"
+          - option "KN"
+        - generic [ref=e17]: Test User
+        - button "Logout" [ref=e18] [cursor=pointer]
+  - main [ref=e19]:
+    - generic [ref=e100]:
+      - heading "🔍 Explore Flights & Hotels" [level=1] [ref=e101]
+      - paragraph [ref=e102]: Real data from live APIs · Map routing for nearby destinations
+      - generic [ref=e103]:
+        - generic [ref=e104]:
+          - generic [ref=e105]:
+            - text: From
+            - textbox "Origin city" [ref=e106]: Delhi
+          - generic [ref=e107]:
+            - text: To
+            - textbox "Destination city" [ref=e108]: Delhi
+          - generic [ref=e109]:
+            - text: Date
+            - textbox [ref=e110]: 2026-06-22
+          - generic [ref=e111]:
+            - text: Budget
+            - combobox [ref=e112]:
+              - option "Budget"
+              - option "Mid-Range" [selected]
+              - option "Luxury"
+          - button "🔍 Search" [active] [ref=e114] [cursor=pointer]
+        - generic [ref=e116]:
+          - generic [ref=e117]: "Mode:"
+          - button "💰 Budget" [ref=e118] [cursor=pointer]
+          - button "✈️ Comfort" [ref=e119] [cursor=pointer]
+          - button "👑 Luxury" [ref=e120] [cursor=pointer]
+          - button "🎒 Solo" [ref=e121] [cursor=pointer]
+          - button "👨‍👩‍👧 Family" [ref=e122] [cursor=pointer]
+        - generic [ref=e123]:
+          - generic [ref=e124]: "Quick:"
+          - button "Delhi → Goa" [ref=e125] [cursor=pointer]
+          - button "Delhi → Mumbai" [ref=e126] [cursor=pointer]
+          - button "Bangalore → Chennai" [ref=e127] [cursor=pointer]
+          - button "London → Paris" [ref=e128] [cursor=pointer]
+          - button "New York → Miami" [ref=e129] [cursor=pointer]
+      - generic [ref=e134]: ❌ Origin and destination must be different cities.
+      - generic [ref=e130]:
+        - generic [ref=e131]: 🌍
+        - generic [ref=e132]: Search for flights & hotels
+        - generic [ref=e133]: Enter origin, destination and click Search
+  - contentinfo [ref=e99]: Travel Planner AI v2 · Real Flights & Hotels · Custom ML NLP · Map Routes
